@@ -1,0 +1,10 @@
+.env
+*.key
+*.pem
+*.keystore
+*.jks
+__pycache__/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
