@@ -8,3 +8,11 @@ __pycache__/
 *.log
 .DS_Store
 Thumbs.db
+
+# UE5 (이 저장소에는 UE 프로젝트를 두지 않음, 실수 방지)
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+*.uasset
+*.umap
